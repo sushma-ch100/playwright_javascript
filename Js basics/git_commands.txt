@@ -1,0 +1,13 @@
+ To initiate repo into git write git init
+ To understand status of current repo write git status 
+ After confirming which files to add use git add .
+ For the first timers 
+ i. if its first time using git on machine use this command git commit -m "First commit from sushma" 
+ ii. you can see please tell me who are you etc then use git config --global user.email "your email address used in github" 
+     git config --global user.name "your name" fill these with information and execute one at a time 
+     --global user.email "sushmachagarlamudi100@gmail.com"
+     --global user.name "sushma-ch100"
+ iii. to make a commit git commit -m "your message"
+To add the local repo to remote repo (github) git remote add origin https://github.com/sushma-ch100/playwright_javascript.git(remote repo address)
+if you would like to add just one file git remote add origin the file name you want to add 
+To push code from local to remote repo git push 

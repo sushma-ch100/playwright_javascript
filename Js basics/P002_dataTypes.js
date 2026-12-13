@@ -1,4 +1,4 @@
-
+//Java script notes
 /*. Javascript datatypes 
 1. primitive data types (primary)
   this is based on data value  these are predefined
