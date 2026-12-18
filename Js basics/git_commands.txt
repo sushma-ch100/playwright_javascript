@@ -11,3 +11,31 @@
 To add the local repo to remote repo (github) git remote add origin https://github.com/sushma-ch100/playwright_javascript.git(remote repo address)
 if you would like to add just one file git remote add origin the file name you want to add 
 To push code from local to remote repo git push 
+
+To start pushing the code 
+step 1 check git status command : git status 
+step 2 check remote repo as well command : git remote -v 
+step 3 add use git add . command : git add .
+step 4 to stage  to the main  command : git commit -m "your commit dialogue"
+step 5 to push the code use command : git push -u origin main 
+step 6 to check the status again to make sure commit happend use command : git status 
+ 
+ To push assignment 
+ git add. 
+ git commit -m "comment "
+ git push  
+
+ To pull any project from remote repo
+ open new folder make sure it shows folder name 
+ then git clone that repo address
+ git clone  https://github.com/PriyankaNigade18/PlaywrightTrainingSA20268Automation 
+
+ To gets updates from the cloned project 
+ open cloned project folder
+ cd projectname 
+ 1. cd PlaywrightTrainingSA20268Automation
+ 2. git pull 
+
+if some changes are made accidently to the cloned code use command : git stash 
+
+ https://github.com/PriyankaNigade18/PlaywrightTrainingSA20268Automation 
